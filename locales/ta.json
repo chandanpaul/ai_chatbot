@@ -1,0 +1,17 @@
+{
+    "app-title": "விவசாய ஐ வலை பயன்பாடு",
+    "footer-text": "© 2023 விவசாய ஐ வலை பயன்பாடு. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.",
+    "search-placeholder": "உங்கள் விவசாய கேள்வியை உள்ளிடவும்...",
+    "language-en": "ஆங்கிலம்",
+    "language-hi": "இந்தி",
+    "language-bn": "வங்காளம்",
+    "language-ta": "தமிழ்",
+    "language-te": "தெலுங்கு",
+    "category-general": "பொது",
+    "category-seeds": "விதைகள்",
+    "category-medicines": "மருந்துகள்",
+    "category-soil": "மண் பராமரிப்பு",
+    "search-btn": "தேடல்",
+    "loading": "ஏற்றுகிறது...",
+    "example-queries": "உதாரண கேள்விகள்:"
+}

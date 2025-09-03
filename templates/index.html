@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="search-form">
+        <form>
+            <input type="text" class="search-input" placeholder="Enter your agricultural query..." data-translate="search-placeholder">
+            <select class="language-selector">
+                <option value="en" data-translate="language-en">English</option>
+                <option value="hi" data-translate="language-hi">Hindi</option>
+                <option value="bn" data-translate="language-bn">Bengali</option>
+                <option value="ta" data-translate="language-ta">Tamil</option>
+                <option value="te" data-translate="language-te">Telugu</option>
+            </select>
+            <div class="category-filters">
+                <button type="button" class="category-btn active" data-category="general" data-translate="category-general">General</button>
+                <button type="button" class="category-btn" data-category="seeds" data-translate="category-seeds">Seeds</button>
+                <button type="button" class="category-btn" data-category="medicines" data-translate="category-medicines">Medicines</button>
+                <button type="button" class="category-btn" data-category="soil" data-translate="category-soil">Soil Care</button>
+            </div>
+            <button type="submit" class="search-btn" data-translate="search-btn">Search</button>
+            <div class="loading" data-translate="loading">Loading...</div>
+        </form>
+
+        <div class="example-queries">
+            <h3 data-translate="example-queries">Example Queries:</h3>
+            <ul class="example-list">
+                <li class="example-item">Best tomato seeds for sandy soil in summer</li>
+                <li class="example-item">Organic pesticide for aphids on wheat</li>
+                <li class="example-item">How to increase soil fertility naturally</li>
+                <li class="example-item">When to plant rice in monsoon season</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="results-container"></div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/search.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/grid.js') }}"></script>
+{% endblock %}

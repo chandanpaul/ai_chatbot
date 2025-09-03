@@ -1,0 +1,17 @@
+{
+    "app-title": "কৃষি এআই ওয়েব অ্যাপ্লিকেশন",
+    "footer-text": "© 2023 কৃষি এআই ওয়েব অ্যাপ্লিকেশন। সমস্ত অধিকার সংরক্ষিত।",
+    "search-placeholder": "আপনার কৃষি প্রশ্ন লিখুন...",
+    "language-en": "ইংরেজি",
+    "language-hi": "হিন্দি",
+    "language-bn": "বাংলা",
+    "language-ta": "তামিল",
+    "language-te": "তেলুগু",
+    "category-general": "সাধারণ",
+    "category-seeds": "বীজ",
+    "category-medicines": "ঔষধ",
+    "category-soil": "মাটি যত্ন",
+    "search-btn": "অনুসন্ধান",
+    "loading": "লোড হচ্ছে...",
+    "example-queries": "উদাহরণ প্রশ্ন:"
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural AI Web Application</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/grid.css') }}">
+</head>
+<body>
+    <header>
+        <h1 data-translate="app-title">Agricultural AI Web Application</h1>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p data-translate="footer-text">© 2023 Agricultural AI Web Application. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/language.js') }}"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

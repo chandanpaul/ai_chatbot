@@ -1,0 +1,17 @@
+{
+    "app-title": "Agricultural AI Web Application",
+    "footer-text": "© 2023 Agricultural AI Web Application. All rights reserved.",
+    "search-placeholder": "Enter your agricultural query...",
+    "language-en": "English",
+    "language-hi": "Hindi",
+    "language-bn": "Bengali",
+    "language-ta": "Tamil",
+    "language-te": "Telugu",
+    "category-general": "General",
+    "category-seeds": "Seeds",
+    "category-medicines": "Medicines",
+    "category-soil": "Soil Care",
+    "search-btn": "Search",
+    "loading": "Loading...",
+    "example-queries": "Example Queries:"
+}

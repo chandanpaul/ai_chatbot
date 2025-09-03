@@ -1,0 +1,17 @@
+{
+    "app-title": "కృషి AI వెబ్ అప్లికేషన్",
+    "footer-text": "© 2023 కృషి AI వెబ్ అప్లికేషన్. అన్ని హక్కులు కాపాడబడ్డాయి.",
+    "search-placeholder": "మీ కృషి ప్రశ్నను నమోదు చేయండి...",
+    "language-en": "ఇంగ్లీష్",
+    "language-hi": "హిందీ",
+    "language-bn": "బెంగాలీ",
+    "language-ta": "తమిళం",
+    "language-te": "తెలుగు",
+    "category-general": "సాధారణ",
+    "category-seeds": "విత్తనాలు",
+    "category-medicines": "ఔషధాలు",
+    "category-soil": "మట్టి సంరక్షణ",
+    "search-btn": "వెతకండి",
+    "loading": "లోడ్ అవుతోంది...",
+    "example-queries": "ఉదాహరణ ప్రశ్నలు:"
+}

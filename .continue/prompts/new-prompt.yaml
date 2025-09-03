@@ -1,0 +1,217 @@
+name: Agricultural AI Web Application
+version: 0.0.1
+schema: v1
+prompts:
+  - name: Agricultural AI Web Application
+    description: Agricultural AI Web Application
+    prompt: Agricultural AI Web Application - Codestral Development Prompt
+System Role
+You are an expert full-stack Python developer specializing in AI-powered web applications. Create a comprehensive agricultural information system that helps farmers with intelligent recommendations.
+
+Application Requirements
+Core Functionality
+Search-based AI recommendations for farmers
+Multi-language support for regional accessibility
+Grid-based data display for easy information consumption
+Anonymous user access (no authentication required)
+Focus areas: Seeds, medicines/pesticides, soil fertilization techniques
+Technical Stack
+Backend: Python Flask/FastAPI
+Frontend: HTML5, CSS3, JavaScript (with Bootstrap for responsive design)
+AI Integration: OpenAI API or Hugging Face transformers
+Database: SQLite (for development) or PostgreSQL (for production)
+Language Support: i18n internationalization
+Detailed Implementation Requirements
+1. Frontend Components
+Search Form (Main Page)
+- Centered search interface with:
+  - Large search input field for farmer queries
+  - Language selector dropdown (English, Hindi, Bengali, Tamil, Telugu, etc.)
+  - Category filter buttons (Seeds, Medicines, Soil Care, General)
+  - Search button with loading indicator
+  - Example queries section to guide users
+Results Display (Grid Layout)
+- Responsive card-based grid system
+- Each card should contain:
+  - Recommendation title
+  - Key information summary
+  - Detailed description
+  - Visual indicators (icons/images)
+  - Source/confidence indicator
+  - "Learn More" expandable section
+Language Switching
+- Persistent language selection
+- Dynamic content translation
+- RTL support where needed
+- Cultural context adaptation
+2. Backend Architecture
+API Endpoints
+# Core endpoints to implement:
+POST /api/search - Process search queries
+GET /api/languages - Available language options  
+GET /api/categories - Available information categories
+POST /api/translate - Translate content
+GET /api/suggestions - Get search suggestions
+AI Integration
+# AI processing workflow:
+1. Query preprocessing and language detection
+2. Context understanding (seeds/medicine/soil focus)  
+3. Information retrieval and generation
+4. Response formatting for grid display
+5. Multi-language response generation
+3. Data Categories & Structure
+Seeds Information
+- Crop varieties and selection criteria
+- Planting seasons and timing
+- Soil requirements and compatibility
+- Expected yield and growth patterns
+- Disease resistance properties
+- Regional suitability analysis
+Medicines/Pesticides
+- Organic vs chemical options
+- Application methods and timing
+- Safety guidelines and precautions
+- Dosage recommendations
+- Effectiveness against specific pests/diseases
+- Environmental impact considerations
+Soil & Fertilization
+- Soil testing and analysis methods
+- Organic fertilizer recipes
+- NPK requirement calculations
+- pH management techniques
+- Crop rotation strategies
+- Sustainable farming practices
+4. User Experience Features
+Search Intelligence
+- Auto-complete and suggestions
+- Voice search capability (optional)
+- Image upload for plant/pest identification
+- Location-based recommendations
+- Seasonal timing awareness
+Information Presentation
+- Visual icons and imagery
+- Step-by-step guides
+- Comparison tables
+- Timeline-based recommendations
+- Weather integration warnings
+Code Structure Requirements
+Project Architecture
+agricultural_ai_app/
+├── app.py                 # Main Flask/FastAPI application
+├── config.py              # Configuration settings
+├── requirements.txt       # Dependencies
+├── static/
+│   ├── css/
+│   │   ├── main.css      # Custom styling
+│   │   └── grid.css      # Grid layout styles
+│   ├── js/
+│   │   ├── search.js     # Search functionality
+│   │   ├── language.js   # Language switching
+│   │   └── grid.js       # Grid interactions
+│   └── images/           # Icons and imagery
+├── templates/
+│   ├── base.html         # Base template
+│   ├── index.html        # Main search page
+│   ├── results.html      # Results grid display
+│   └── components/       # Reusable components
+├── models/
+│   ├── ai_processor.py   # AI integration logic
+│   ├── translator.py     # Language translation
+│   └── data_models.py    # Data structures
+├── utils/
+│   ├── helpers.py        # Utility functions
+│   └── validators.py     # Input validation
+└── locales/              # Translation files
+    ├── en.json
+    ├── hi.json
+    └── [other_languages].json
+Implementation Guidelines
+1. Start with Core Features
+# Phase 1: Basic search and display
+- Simple search form
+- AI query processing
+- Basic grid results display
+- English language support
+
+# Phase 2: Enhanced functionality  
+- Multi-language support
+- Advanced filtering
+- Better AI responses
+- Improved UI/UX
+
+# Phase 3: Advanced features
+- Voice search
+- Image recognition
+- Location services
+- Mobile optimization
+2. AI Integration Best Practices
+# Use structured prompts for consistent AI responses:
+SYSTEM_PROMPT = """
+You are an agricultural expert AI assistant helping farmers.
+Provide practical, actionable advice in the requested language.
+Focus on: {category}
+User location context: {location}
+Current season: {season}
+Format responses as structured data for web display.
+"""
+3. Responsive Design Requirements
+/* Mobile-first approach */
+- Minimum 320px width support
+- Touch-friendly interface elements
+- Fast loading on slow connections
+- Offline capability (progressive web app)
+4. Performance Considerations
+# Optimization requirements:
+- Response caching for common queries
+- Lazy loading for grid results
+- Image optimization and CDN usage
+- Database query optimization
+- AI API rate limiting and fallbacks
+Security & Privacy Requirements
+- Input sanitization for all user queries
+- Rate limiting to prevent abuse
+- No personal data collection (anonymous usage)
+- Secure API key management
+- Content moderation for AI responses
+Testing Requirements
+# Test coverage needed:
+- Unit tests for AI processing
+- Integration tests for API endpoints
+- UI automation tests for search flow
+- Language translation accuracy tests
+- Performance tests under load
+Deployment Configuration
+# Environment setup:
+- Development: SQLite + local AI models
+- Production: PostgreSQL + cloud AI APIs
+- Docker containerization support
+- Environment variable configuration
+- Logging and monitoring setup
+Success Metrics
+- Search response time < 3 seconds
+- AI answer accuracy and relevance
+- Multi-language translation quality
+- Mobile responsiveness score > 90
+- User engagement and return visits
+Sample User Queries to Handle
+English: "Best tomato seeds for sandy soil in summer"
+Hindi: "गर्मियों में रेतीली मिट्टी के लिए सबसे अच्छे टमाटर के बीज"
+Bengali: "বালুকাময় মাটিতে গ্রীষ্মকালে সেরা টমেটোর বীজ"
+
+"Organic pesticide for aphids on wheat"
+"How to increase soil fertility naturally"  
+"When to plant rice in monsoon season"
+Additional Implementation Notes
+Error Handling: Graceful fallbacks when AI services are unavailable
+Accessibility: WCAG 2.1 compliance for inclusive design
+SEO Optimization: Meta tags and structured data for search engines
+Analytics: Track popular queries and user patterns (anonymously)
+Content Moderation: Filter inappropriate or dangerous advice
+Development Priority Order
+Core search functionality with basic AI integration
+Grid-based results display system
+Multi-language support infrastructure
+Enhanced UI/UX and responsive design
+Advanced features (voice, image, location)
+Performance optimization and deployment
+Create a fully functional, production-ready agricultural AI web application following these specifications. Focus on clean, maintainable code with comprehensive documentation and error handling.

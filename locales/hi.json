@@ -1,0 +1,17 @@
+{
+    "app-title": "कृषि एआई वेब एप्लिकेशन",
+    "footer-text": "© 2023 कृषि एआई वेब एप्लिकेशन. सभी अधिकार सुरक्षित।",
+    "search-placeholder": "अपना कृषि प्रश्न दर्ज करें...",
+    "language-en": "अंग्रेज़ी",
+    "language-hi": "हिंदी",
+    "language-bn": "बंगाली",
+    "language-ta": "तमिल",
+    "language-te": "तेलुगु",
+    "category-general": "सामान्य",
+    "category-seeds": "बीज",
+    "category-medicines": "दवाइयाँ",
+    "category-soil": "मिट्टी देखभाल",
+    "search-btn": "खोज",
+    "loading": "लोड हो रहा है...",
+    "example-queries": "उदाहरण प्रश्न:"
+}
